@@ -1,0 +1,7 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "model:purchase.configuration.create_shipment_on_confirm,string:"
+msgid "Purchase Configuration Create Shipment On Confirm"
+msgstr "Creación de albaranes al confirmar la compra"
